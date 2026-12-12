@@ -31,7 +31,7 @@ I'm a passionate developer interested in building scalable web applications, int
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kowshikverse&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kowshik22930&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kowshikverse&layout=compact&theme=tokyonight)
 
 ### 🤝 Connect With Me
 
